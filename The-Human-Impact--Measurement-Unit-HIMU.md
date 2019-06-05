@@ -106,3 +106,13 @@ As such, the technical solution that is proposed, has been designed along the fo
 4. It should allow the economy to transform at a pace that is sustainable.
 5. It should be designed so as not to create political or lobbyist oppositions.
 6. It should be universal and borderless, useable by individuals of all countries. 
+
+To which the following are added:
+
+1. It should be built in the interest of mankind and no unique individual or group of individual.
+2. It should not be controlled by, or be under significant influence of any government, lobby, or private interests.
+3. It should adopt a decentralized structure, so as to develop globally, stemming from the people’s willingness to contribute to reducing the human impact.
+4. It should be based on mathematical and scientific rules and reasonings.
+5. It should to be designed to be pervasive, affect the entire production organization of the planet (which is commonly referred to as "the economy") and transform it. 
+
+### ⋅⋅⋅ 3.Concept
