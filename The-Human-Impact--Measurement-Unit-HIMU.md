@@ -115,4 +115,4 @@ To which the following are added:
 4. It should be based on mathematical and scientific rules and reasonings.
 5. It should to be designed to be pervasive, affect the entire production organization of the planet (which is commonly referred to as "the economy") and transform it. 
 
-### ⋅⋅⋅ 3. Concept
+### ⋅⋅⋅ 3. Concept⋅⋅
