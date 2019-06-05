@@ -132,7 +132,7 @@ Here is how this impacts decisions on a daily basis. Let’s consider the case o
 
 In a free market, the most powerful force is the market itself. Making the change come from the market is like creating an unstoppable force.
 
-###4. Why make it a currency, and not just an indicator?
+### 4. Why make it a currency, and not just an indicator?
 
 For the end-user, a simple indicator measuring the impact of salad A, V/S salad B is enough to help reduce their impact. However, being able to provide this perfectly accurate measurement of the environmental impact for each and every product of a business is possible only at the condition of a perfect awareness of the "impact contribution" of each sub-component of the final product, and of each step in the production of each sub-component. 
 
@@ -272,6 +272,7 @@ This is known as Manhattan distance because all paths from the bottom left to to
 INSERT IMAGE!!!!!!!!
 
 This is also known as the 𝐿1 norm because the 𝐿𝑝 norm is defined as:
+
 INSERT IMAGE!!!!!!!!!!!!
 
 You can see how p=1 and x=a-b leads to the first formula.
