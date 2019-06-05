@@ -146,7 +146,7 @@ Consumers now pay an environmental price for goods and services. But how is this
 
 Let’s take the simple case where 100% of the supply chain of a product is compliant with our system. Then, the environmental impact is transmitted simply along the chain using principles analogous to Kirchhoff’s law.
 
-###The Kirchhoff law.
+#### The Kirchhoff law.
 
 The Kirchhoff law is used in electronics, and describes how the total electric current going towards a node must equal the total electric current leaving the node:
 
@@ -192,7 +192,7 @@ This approach takes into account only the overall waste volume, but not the impa
 Some countries like China are responsible for a lot of the pollution of the world, but this pollution is caused by the production of goods for other countries, of which the citizens are primarily responsible for. 
 Only a measurement/grading system taking into account the entire supply chain is able to give an accurate result. A currency goes through the entire supply chain, and accounts for improvements that suppliers would make in their processes without the need for supervision.
 
-**Organic production **
+**Organic production**
 
 Agriculture that is supposed to be better for the environment (organic or not), is usually hard for farmers to transition to technically, and even harder business wise. Customers have a hard time paying more for a production that can seem equivalent to them. Labels are often not enough of a guarantee to them. A measuring unit allows the market to know exactly what it is paying for, and choose if it is worth it. 
 
@@ -210,6 +210,7 @@ Indicators taking into account recycling in their calculation cannot guarantee t
 A company recycling products would put back on the market some products with a very low environmental impact, such that it could even make an eco-credit profit, and be able to compensate the people recycling their used goods with eco-credits. 
 
 **Incentivizing re-use**
+
 Currently many businesses are only interested in selling newly-produced items, as opposed to re-using and repairing, or re-conditioning old, or used items. The considerably lower HI associated with re-using can incentivize customers, and thus businesses. 
 
 **Applying well known financial rationality**
@@ -262,7 +263,7 @@ and:
 Because it is more destabilizing for humans to deal with income variations than price variations, using Qix/MSx and Cx as factors (equivalent to the number of times the planet over-consumes this specific resource) helps introduce, enhance, or decrease price differences if some resources’ usage need to be urgently decreased, or fostered.
 For instance if a resource is used by the planet 2x more than sustainably reasonable, a 2x factor can applied on the prices of this resource to emphasize the harm.
 
-####b. What is the Manhattan distance or Manhattan norm?
+#### b. What is the Manhattan distance or Manhattan norm?
 
 The Manhattan distance between two vectors (or points) a and b is defined as ∑𝑖|𝑎𝑖−𝑏𝑖| over the dimensions of the vectors.
 
@@ -272,6 +273,7 @@ INSERT IMAGE!!!!!!!!
 
 This is also known as the 𝐿1 norm because the 𝐿𝑝 norm is defined as:
 INSERT IMAGE!!!!!!!!!!!!
+
 You can see how p=1 and x=a-b leads to the first formula.
 
 _With a Manhattan distance to keep track of the usage of resources, in theory, the following problem could happen:_
