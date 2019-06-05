@@ -214,3 +214,61 @@ When choosing between different investment options, for instance when choosing t
 **Helping customers optimize their choices in terms of consumption**
 
 **Helping large organizations assess their impact, and efforts to reduce it**
+
+### 8. How is the impact price of goods and services determined in theory (Section in pre-draft)
+
+In order to come up with a single price tag for a good or service being sold, 2 constraints need to be addressed: 
+
+1. Each product is the result of the action of several transformations, assemblies, and divisions of products or bulks of products, from several suppliers.
+2. Each action on a product or its sub-components might use one or many different and uncorrelated resources (of which we want to measure the usage).
+3. For usage and adoption reasons, only one single price tag should emerge from the sum of all the actions and resources involved in the production of one item.
+
+Hence, in order for the final price to be easy to determine, it should be the sum of the prices of all its sub-components; and each individual resource’s usage impact should be summed in the total using a same unique unit.
+
+####a. Definitions:
+
+To determine any price P for a product, composed of several sub-components, we introduce:
+**Number of dimensions N**: the number of different resources we take into account in the calculation of the price. Each price can be expressed as the (Manhattan) norm of a vector, of which each dimension represents the usage price of one resource.
+
+**P** = [price of the product]
+**Pi** = [the price of a sub-component "i", used in our product]
+
+Let **X**, the N-dimensional space for each resource x that we include in the measurement.
+
+For simplicity, we assume that each sub-component i is directly produced from the resources in **X**, without using any other sub-component.
+
+Let **MS** in **X**, the vector of the maximum quantity that can be sustainably used each month of each resource.
+**MSx** = the maximum sustainable quantity of x that all humans can use sustainably each month. This value is set regularly by a panel of experts.
+
+Let **Qi**, the vector of all quantities of resources x from vector X being used for sub-component i.
+Then Qxi = the quantity of x used to produce product i.
+
+**Cx** = an adjustment constant, unique to each resource, used to make prices human readable and eventually add arbitrary weights on resources.
+**Pix = Qxi / MSx * Cx**
+**Pi** = manhattan_norm(**Pix**) 
+
+and:
+**P** = sum(**Pi**) over all sub-components used to produce the product
+
+Because it is more destabilizing for humans to deal with income variations than price variations, using Qix/MSx and Cx as factors (equivalent to the number of times the planet over-consumes this specific resource) helps introduce, enhance, or decrease price differences if some resources’ usage need to be urgently decreased, or fostered.
+For instance if a resource is used by the planet 2x more than sustainably reasonable, a 2x factor can applied on the prices of this resource to emphasize the harm.
+
+####b. What is the Manhattan distance or Manhattan norm?
+
+The Manhattan distance between two vectors (or points) a and b is defined as ∑𝑖|𝑎𝑖−𝑏𝑖| over the dimensions of the vectors.
+
+This is known as Manhattan distance because all paths from the bottom left to top right of this idealized city have the same distance:
+
+INSERT IMAGE!!!!!!!!
+
+This is also known as the 𝐿1 norm because the 𝐿𝑝 norm is defined as:
+INSERT IMAGE!!!!!!!!!!!!
+You can see how p=1 and x=a-b leads to the first formula.
+
+_With a Manhattan distance to keep track of the usage of resources, in theory, the following problem could happen:_
+
+_Let A,B and C, 3 resources that we are tracking the usage of. _
+_For each resource, each human receives (after factoring in weights Ca, Cb, and Cc to normalize each resource’s price) 100 credits to be spent on. _
+_In this case, each human receives 300 credits. However, if only 100 units of each resource can be consumed reasonably for a sustainable world, nothing prevents a human from buying a good or service that would cost 150 credits, but for which all of the cost would be in 1 of the resources. Taken at scale, this behavior could mean that humans could overshoot the sustainable consumption limit of a resource without breaking the rules of the system, or at least without being conscious of this fact._
+
+_This problem can be easily circumvented on the average of a population, by adding and adapting the weights on the dimensions of each resource, based on the overconsumption of this resource. The weights (here Ca, Cb, and Cc) can be updated on a regular basis, to take into account for a sudden over-usage._
