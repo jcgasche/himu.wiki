@@ -115,4 +115,27 @@ To which the following are added:
 4. It should be based on mathematical and scientific rules and reasonings.
 5. It should to be designed to be pervasive, affect the entire production organization of the planet (which is commonly referred to as "the economy") and transform it. 
 
-### ⋅⋅⋅ 3. Concept⋅⋅
+### 3. Concept
+
+The concept is based on an adaptation and augmentation of calculations like the ones done by online evaluations from NGOs. These calculators extrapolate how many planet earth would be needed to sustainably provide resources if the entire population of the planet was to live like a person taking the online test.
+
+
+_Creating a single, universal indicator for all goods and services, giving a measure of their human impact in a single unit._
+
+_This indicator represents the environmental cost of each good and service, and as such can be considered and used like a new kind of currency, that is used not instead, but alongside every country’s currency. _
+
+_While the usual currencies measure the value of human effort put into providing a good or a service, this currency measures the consumption of the resources of the planet made by this good or service._
+
+Every human gets its right to dispose of the resources of the planet by receiving a certain amount of this currency at the beginning of each month. At every purchase they make, 2 prices need to be paid: the usual one,  representing the "human production effort" value, and a second one, representing the environmental cost associated.
+
+Here is how this impacts decisions on a daily basis. Let’s consider the case of a restaurant offering 2 salads: a beef and parmesan cheese salad, and a vegetable salad. Both of them are offered at the same price of $15. However, as one can presume, the environmental effort required by the beef salad would be much greater than the vegetables one, resulting in a price in the environmental currency being much greater for the former than the latter. Market forces being at play, consumers willing to participate would be inclined to make a choice in favor of the less impacting vegetable salad, without hurting the restaurant’s finances. This acts as an incentive for the restaurant to offer more low-impact dishes.
+
+In a free market, the most powerful force is the market itself. Making the change come from the market is like creating an unstoppable force.
+
+**4. Why make it a currency, and not just an indicator?**
+
+For the end-user, a simple indicator measuring the impact of salad A, V/S salad B is enough to help reduce their impact. However, being able to provide this perfectly accurate measurement of the environmental impact for each and every product of a business is possible only at the condition of a perfect awareness of the "impact contribution" of each sub-component of the final product, and of each step in the production of each sub-component. 
+
+This can be seen as considerably hard, unless taking into account that each increment of the impact of the end-product is caused by a step that translates into an economic operation, with necessarily a financial transaction attached to it. As such, it is possible by following the financial transactions all along the supply chain, to link the end-consumer of a salad to the suppliers of each individual raw ingredient. Hence, by also using a parallel currency, the same path can be followed all the way to the top of the supply chain to similarly measure with precision the human-impact cost of any good or service.
+
+###### Using a currency is the only way to measure accurately at scale the environmental impact caused by every operation in the global supply chain. 
