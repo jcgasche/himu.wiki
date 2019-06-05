@@ -122,7 +122,7 @@ The concept is based on an adaptation and augmentation of calculations like the 
 
 _Creating a single, universal indicator for all goods and services, giving a measure of their human impact in a single unit._
 
-_This indicator represents the environmental cost of each good and service, and as such can be considered and used like a new kind of currency, that is used not instead, but alongside every country’s currency. _
+_This indicator represents the environmental cost of each good and service, and as such can be considered and used like a new kind of currency, that is used not instead, but alongside every country’s currency._
 
 _While the usual currencies measure the value of human effort put into providing a good or a service, this currency measures the consumption of the resources of the planet made by this good or service._
 
@@ -138,4 +138,79 @@ For the end-user, a simple indicator measuring the impact of salad A, V/S salad 
 
 This can be seen as considerably hard, unless taking into account that each increment of the impact of the end-product is caused by a step that translates into an economic operation, with necessarily a financial transaction attached to it. As such, it is possible by following the financial transactions all along the supply chain, to link the end-consumer of a salad to the suppliers of each individual raw ingredient. Hence, by also using a parallel currency, the same path can be followed all the way to the top of the supply chain to similarly measure with precision the human-impact cost of any good or service.
 
-###### Using a currency is the only way to measure accurately at scale the environmental impact caused by every operation in the global supply chain. 
+_Using a currency is the only way to measure accurately at scale the environmental impact caused by every operation in the global supply chain._
+
+**5. How is the environmental impact information passed along the entire supply chain?**
+
+Consumers now pay an environmental price for goods and services. But how is this value passed along the supply chain to determine this final price?
+
+Let’s take the simple case where 100% of the supply chain of a product is compliant with our system. Then, the environmental impact is transmitted simply along the chain using principles analogous to Kirchhoff’s law.
+
+####The Kirchhoff law.
+The Kirchhoff law is used in electronics, and describes how the total electric current going towards a node must equal the total electric current leaving the node:
+
+INSERT IMAGE!!!!!!!!!!!!!!!!!!!!
+
+In order for the impact measurement to be accurate, every business along the supply chain needs to follow Kirchhoff’s law: the total amount of environmental currency paid by its customers must equal the amount it’s paying to its suppliers. Or in other terms, the customers are paying for the real net environmental cost of every one of the sub-components used in the product they purchase. 
+
+The impact "credit" is thus passed all the way to the top of the supply chain with a perfect accuracy, as such:
+
+INSERT IMAGE!!!!!!!!!!!!!!!!!!!!
+
+This supposes to have a 100% compliant supply chain, which of course can’t be the case out of the box. These concerns and how to circumvent them are addressed later in the text.
+
+Simply summed up, in this ideal scenario, the end-consumers pay for the impact cost of each and every good and service they consume, and so is true of every business until the top of the supply chain. In reality, there are far more end-consumers than businesses producing raw materials: by monitoring and auditing the production of just a few of all businesses, we’re able to track down the exact environmental impact of each good till the end-consumer.
+
+**6. What is the business incentive for them to participate?**
+
+First, let’s acknowledge that the system can seem like an incredible burden to businesses, as they would have to give a level of transparency they would not normally be comfortable with, and have to implement a parallel accounting and billing system, including hardware, software, and personnel training constraints.
+
+Some of this burden can be reduced by designing elegant solutions, but it’s reasonable to say that there will always remain an increment of burden for businesses to participate in this system.
+
+Hence, the only way to make up for this burden, if it cannot disappear, is for the system to be designed in a way that will more than compensate it, and bring an advantage to the early adopters.
+
+For this, the greatest force is the great enthusiasm and motivation of some customers, in many parts of the world, to make changes in their life to minimize their impact.
+These extremely engaged customers would form the core of early users needed, and voluntarily choose to spend more and more often at participating businesses than in other non-participating businesses.
+
+That helps set target for early adopters in both end-users, and businesses. The former need to be the most environmentally-engaged citizens, the latter could be any business that sell to these customers with a marketing centered around these problematics.
+
+### 7. Concrete use-cases of a single, universal indicator
+
+**Carbon tax**
+The carbon tax is a direct impediment to the economy. It impacts the lower social classes more than higher ones (richer people can pay for these carbon taxes and pollute a lot more than poorer people.)
+An indicator provides a softer incentive, more accurate. 
+
+**Trash bag tax**
+In countries like Switzerland, all trash must be disposed in government issued trash bags, sold at a high price, to incentivize people to decrease the amount of waste they generate.
+This approach takes into account only the overall waste volume, but not the impact of each piece of waste, and does not take into account other aspects intervening in the production process.
+
+**Exported waste and pollution**
+Some countries like China are responsible for a lot of the pollution of the world, but this pollution is caused by the production of goods for other countries, of which the citizens are primarily responsible for. 
+Only a measurement/grading system taking into account the entire supply chain is able to give an accurate result. A currency goes through the entire supply chain, and accounts for improvements that suppliers would make in their processes without the need for supervision.
+
+**Organic production **
+Agriculture that is supposed to be better for the environment (organic or not), is usually hard for farmers to transition to technically, and even harder business wise. Customers have a hard time paying more for a production that can seem equivalent to them. Labels are often not enough of a guarantee to them. A measuring unit allows the market to know exactly what it is paying for, and choose if it is worth it. 
+
+**Market competition on ecology**
+2 products claiming to be environmentally friendly can have very different impacts. A single measurement unit helps the customer understand what is the best value for price, and force companies towards a greater efficiency.
+
+**Clarity on marketing**
+Many products claim to be eco-friendly are only re-branded products with a small tweak, without any real disruption. A clear indicator allows to differentiate pure marketing from real impact. That includes soaps, cars, electric power, carbon-compensated goods, …
+
+**Taking into account recycling**
+Indicators taking into account recycling in their calculation cannot guarantee that a product will be recycled, at the level of performance taken into account for the calculation.
+A company recycling products would put back on the market some products with a very low environmental impact, such that it could even make an eco-credit profit, and be able to compensate the people recycling their used goods with eco-credits. 
+
+**Incentivizing re-use**
+Currently many businesses are only interested in selling newly-produced items, as opposed to re-using and repairing, or re-conditioning old, or used items. The considerably lower HI associated with re-using can incentivize customers, and thus businesses. 
+
+**Applying well known financial rationality**
+When choosing between different investment options, for instance when choosing the type of window, roof, or energy generation for a house, a single impact indicator allows to apply the same mathematics used in finance, to calculate ROIs on a longer term. For instance, it could help decide between a low-quality insulation with a low production impact cost, and a higher quality insulation that would have a greater production impact cost.
+
+**Helping engineers, architects, designers, to build products with a lower environmental impact**
+
+**Helping store owners to put together an assortment that’s better for the environment**
+
+**Helping customers optimize their choices in terms of consumption**
+
+**Helping large organizations assess their impact, and efforts to reduce it**
