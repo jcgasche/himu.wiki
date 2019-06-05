@@ -82,3 +82,27 @@ A first reason why it’s extremely hard for the global public to make efforts i
 
 The transition that needs to take place in order to consume globally in a sustainable way will require a complete re-invention and re-construction of the industrial, agricultural, and logistic systems and processes in place. This can only be accomplished with a stronger than ever economy, which we can consider as representing the level of organization that a society achieves in supplying the goods and services demanded by the market (itself).
 
+A popular among governments idea is the Carbon-tax model, and its derivatives. By artificially increasing the price of goods and services perceived as polluting, the hope is to decrease their usage. It however can face several critics, as:
+1. For now, being used mostly to address the Carbon issue, while this is only a small part  (even if important) of the human impact problem; even though in theory it could be applied to every part of the human impact problem.
+2. Applying it to all goods and services could lead to a problematic situation for the less wealthy and poor people where first necessity goods become unaffordable. The problem is even enhanced by the fact that sustainable consumption can be more costly than unsustainable, decreasing the number of options for people without resort. A system of subsidies to counterbalance this effect would be first extremely hard to put in place for practical and political reasons, and hard to monitor to ensure that the intended effect of the impact tax are achieved.
+3. Applying an impact tax to all goods and services would also mean an unequal access to the planet’s resources for each human being, which can be perceived as socially unacceptable.
+4. The higher prices induced by such a tax could also hurt the economy in a way that it could not recover from, which would harm the ultimate goal of transitioning to a sustainable civilization. In particular, higher prices set suddenly and at the same level globally would tend to slow down the economy as they would prevent people from consuming goods and services they cannot afford with their current level of revenue. Such a slow down, if happening in a timeframe that does not allow for the time and investments necessary for the economy to favor the apparition of sustainable alternatives, would lead to a collapse of the system instead of a transformation.
+5. Because of this threat, industry lobbies strongly oppose any such initiative, of a Carbon or impact based tax.
+6. Because countries could maybe agree on an acceptable increase of prices in proportion at PPA, but certainly not globally on an equal value (as an insignificant increase in price for a certain product in a rich country could turn extreme in a poor country, and vice versa), further global disparities in prices would be introduced, with the concrete threat of making the system even less efficient than it currently is. 
+
+As recent riots in France highlighted, ("yellow jacket riots", up to 250’000 people protesting every week from 12/2018 to 06/2019 - of which one among several triggers were the announcement by the French government of increased taxes on fuel) it also appears that a direct financial pressure in order to operate the transition could be met with an adverse reaction by part of the general public.
+
+Furthermore, the problem of human impact on the planet is much wider than just its carbon footprint. Because of its activities, mankind is threatening the existence of millions of species, making thousands of square kilometers of land sterile through desertification, and destroying the natural and/or man-made beauty of countless sites. 
+
+Carbon captures most of the attention of the public and governments because it represents the most immediate threat to our existence, **but is by far only a fraction of the problem** if we have for objective to maintain, and enhance, the unique habitat characteristics of our planet.
+
+_This paper proposes be a part of the solution to reducing the human impact problem, by enabling each individual to measure their environmental impact at each of their consumption choices._
+
+As such, the technical solution that is proposed, has been designed along the following principles:
+
+1. It should be able to apply to all dimensions of the human impact.
+2. It should not decrease the standards of living of the poorest other than by their own will.
+3. It should not make distinctions based on wealth, country, or any other criteria on the ability of a human to dispose of the resources of the planet. All humans should be born with an equal right to dispose of the resources of the planet.
+4. It should allow the economy to transform at a pace that is sustainable.
+5. It should be designed so as not to create political or lobbyist oppositions.
+6. It should be universal and borderless, useable by individuals of all countries. 
