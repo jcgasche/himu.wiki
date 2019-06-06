@@ -12,7 +12,7 @@ White Paper for a global environmental currency to foster sustainable developmen
 
 
 
-## Table of Contents:
+# Table of Contents:
 
 
 1. Problem 
@@ -58,7 +58,7 @@ White Paper for a global environmental currency to foster sustainable developmen
 20. Contact
 
 
-## 1. Problem
+# 1. Problem
 
 Climate change, mass extinction of species, degradation of the natural habitat, are problems we are facing and are aware of. Today there is a global consensus that the human impact on the planet is not limited to carbon dioxide, and needs to be reduced, whether it is carbon dioxide, plastic waste, soil use, or other kinds of pollution in the air, land and oceans.
 
@@ -76,7 +76,7 @@ _Taking the example of organic production, which is supposed to be better for th
 
 This problem is contiguous with "green marketing", that often puts forward environmental qualities of products without any real ground for it, and even less breakthrough changes, resulting in sticking a green label on an existing product to improve its sales. 
 
-## 2. Current limitations
+# 2. Current limitations
 
 A first reason why it’s extremely hard for the global public to make efforts in favor of a reduction of human impact, is the lack of an efficient and ubiquitous measurement system for each person’s individual impact.
 
@@ -117,7 +117,7 @@ To which the following are added:
 4. It should be based on mathematical and scientific rules and reasonings.
 5. It should to be designed to be pervasive, affect the entire production organization of the planet (which is commonly referred to as "the economy") and transform it. 
 
-## 3. Concept
+# 3. Concept
 
 The concept is based on an adaptation and augmentation of calculations like the ones done by online evaluations from NGOs. These calculators extrapolate how many planet earth would be needed to sustainably provide resources if the entire population of the planet was to live like a person taking the online test.
 
@@ -134,7 +134,7 @@ Here is how this impacts decisions on a daily basis. Let’s consider the case o
 
 In a free market, the most powerful force is the market itself. Making the change come from the market is like creating an unstoppable force.
 
-## 4. Why make it a currency, and not just an indicator?
+# 4. Why make it a currency, and not just an indicator?
 
 For the end-user, a simple indicator measuring the impact of salad A, V/S salad B is enough to help reduce their impact. However, being able to provide this perfectly accurate measurement of the environmental impact for each and every product of a business is possible only at the condition of a perfect awareness of the "impact contribution" of each sub-component of the final product, and of each step in the production of each sub-component. 
 
@@ -142,7 +142,7 @@ This can be seen as considerably hard, unless taking into account that each incr
 
 _Using a currency is the only way to measure accurately at scale the environmental impact caused by every operation in the global supply chain._
 
-## 5. How is the environmental impact information passed along the entire supply chain?
+# 5. How is the environmental impact information passed along the entire supply chain?
 
 Consumers now pay an environmental price for goods and services. But how is this value passed along the supply chain to determine this final price?
 
@@ -164,7 +164,7 @@ This supposes to have a 100% compliant supply chain, which of course can’t be 
 
 Simply summed up, in this ideal scenario, the end-consumers pay for the impact cost of each and every good and service they consume, and so is true of every business until the top of the supply chain. In reality, there are far more end-consumers than businesses producing raw materials: by monitoring and auditing the production of just a few of all businesses, we’re able to track down the exact environmental impact of each good till the end-consumer.
 
-## 6. What is the business incentive for them to participate?
+# 6. What is the business incentive for them to participate?
 
 First, let’s acknowledge that the system can seem like an incredible burden to businesses, as they would have to give a level of transparency they would not normally be comfortable with, and have to implement a parallel accounting and billing system, including hardware, software, and personnel training constraints.
 
@@ -177,7 +177,7 @@ These extremely engaged customers would form the core of early users needed, and
 
 That helps set target for early adopters in both end-users, and businesses. The former need to be the most environmentally-engaged citizens, the latter could be any business that sell to these customers with a marketing centered around these problematics.
 
-## 7. Concrete use-cases of a single, universal indicator
+# 7. Concrete use-cases of a single, universal indicator
 
 ### Carbon tax
 
@@ -227,7 +227,7 @@ When choosing between different investment options, for instance when choosing t
 
 ### Helping large organizations assess their impact, and efforts to reduce it
 
-## 8. How is the impact price of goods and services determined in theory _(Section in pre-draft)_
+# 8. How is the impact price of goods and services determined in theory _(Section in pre-draft)_
 
 In order to come up with a single price tag for a good or service being sold, 2 constraints need to be addressed: 
 
@@ -287,7 +287,7 @@ _In this case, each human receives 300 credits. However, if only 100 units of ea
 
 _This problem can be easily circumvented on the average of a population, by adding and adapting the weights on the dimensions of each resource, based on the overconsumption of this resource. The weights (here Ca, Cb, and Cc) can be updated on a regular basis, to take into account for a sudden over-usage._
 
-## 9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information)
+# 9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information)
 
 _By default, the impact of a good or service is determined by making the worst case scenario assumptions at every step that can’t be measured: producers that do not want to be audited are not participating in the effort to reduce the human impact, and should be penalized, no matter the actual performance of their products._
 
@@ -334,7 +334,7 @@ _How do partner stores give a good breakdown of the eco cost quickly?_
 _An option could be to have bar codes next to each item, that the consumer is scanning when he shops._
 _The partner shop would fill in online the info about this product._
 
-## 10. In practice: system overview 
+# 10. In practice: system overview 
 
 _This section is empty or not detailed enough_
 
@@ -367,11 +367,11 @@ How does a store get set up? Entering a list of product in our db: requires some
 
 How do we transform each partnering business in an ambassador that will sign up its suppliers for the system?
 
-## 11. Practical example (Exercise)
+# 11. Practical example (Exercise)
 
 _Onboarding a food market. What are the steps? (to create) an example of how we would onboard and measure prices on a food market._
 
-## 12. Organization Structure
+# 12. Organization Structure
 
 There is a central system that is managed by a central tech team, and an impact assessment team that puts prices on things.
 What is decentralized is how other teams go on to onboard more businesses, and market the system to users, on different markets, and assess the real impact.
@@ -408,7 +408,7 @@ The Go To Market ambassadors
 (to create) team organization + decentralization
 (to create) paragraph on possible GTM ways and timeline
 
-## 13. Go to market strategies: different deployment scenarios
+# 13. Go to market strategies: different deployment scenarios
 
 ### a. What is an MVP? 
 
@@ -444,7 +444,7 @@ _This section is empty or not detailed enough_
 
 _This section is empty or not detailed enough_
 
-## 14. Go to market timeline (Where do we start first)
+# 14. Go to market timeline (Where do we start first)
 
 Stage | Actions
 --- | --- 
@@ -461,27 +461,27 @@ Stage | Actions
 **Expansion** | Opening of signups to the general public
 **Expansion** | Establishment of a structure for a network of ambassadors, with a 2-way communication channel, to create a permanent feedback loop
 
-## 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved?
+# 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved?
 
 _This section is empty or not detailed enough_
 
-## 16. Funding
+# 16. Funding
 
 Would raising funds make sense and under which conditions should it be raised?
 
 _This section is empty or not detailed enough_
 
-## 17. Technological architecture, man-hours needed, investment needed
+# 17. Technological architecture, man-hours needed, investment needed
 
 _This section is empty or not detailed enough_
 
-## 18. Legal structures needed
+# 18. Legal structures needed
 
 Probably a non profit established in a neutral country inspiring trust, such as Switzerland.
 
 _This section is empty or not detailed enough_
 
-## 19. Legal structures needed
+# 19. Legal structures needed
 
 Appendix: Special cases and questions
 
@@ -506,7 +506,7 @@ All this will result in a monsterous database that will need to be kept up to da
 
 What about if we take into account resources where humans consume less than the planet can sustainably produce?
 
-## 20. Contact
+# 20. Contact
 
 Jean-Charles Gasche
 
