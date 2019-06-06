@@ -421,6 +421,18 @@ An MVP (V0) would allow the following parties to do the following things:
 
 INSERT TABLE!!!!!!!!!!!!!!!
 
+Version | Users / Consumers | Businesses
+--- | --- | ---
+**MVP** | Get an account with a fixed amount of credits each month
+**MVP** | Calculate a rough HI cost for each one of their products. 
+ | Register all their purchases, and get their consumption taken into account in their balance | Save the results and formula for each of their products in a profile.
+**MVP** | Get an estimate of the HI cost of each product, before purchasing them. | .
+
+#### b. Subsequent versions 
+
+INSERT TABLE!!!!!!!!!!!!!!!
+
+
 #### c. Scenario for a lean start: little or no investment available
 
 _This section is empty or not detailed enough_
