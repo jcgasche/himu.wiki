@@ -363,6 +363,7 @@ How does a store get set up? Entering a list of product in our db: requires some
 * paragraph on Assessment of impact and price setting: ideas of models to follow 
 
 -> step 1: provide customers with a generic cost for what they buy.
+
 -> step 2: provide customers with an exact cost for each item. -> how do we start with just an item, and investigate all the way to the top of the supply chain for it? Can we have a self-running assessment process for a product?
 
 How do we transform each partnering business in an ambassador that will sign up its suppliers for the system?
@@ -376,3 +377,112 @@ _Onboarding a food market. What are the steps? (to create) an example of how we 
 There is a central system that is managed by a central tech team, and an impact assessment team that puts prices on things.
 What is decentralized is how other teams go on to onboard more businesses, and market the system to users, on different markets, and assess the real impact.
 
+#### a. Strategy team
+
+The strategy team is responsible for writing, and keeping evolving the paper.
+The paper is the guide book of the initiative, and contains the rules and principles that apply to the initiative.
+The strategy team work on the paper independently, using a version control system such as git, and meets regularly to discuss changes made by everyone, and approve, or disapprove them.
+
+The strategy team defines the requirements for the tech team.
+The strategy team chooses the members and voting rights of the members of the environmental exports team.
+The strategy team decides and sets the coefficients C for each resouce, in the calculation of prices.
+
+#### b. Technical team
+
+The tech team works on an open source model, following requests for features established and prioritized by the strategy team.
+A technical committee, appointed by the tech team, is in charge of taking the leadership on the development, assessment of PRs, merges, selection of contributors, and regular code reviews.
+The technical team can also include designers and other creators or consultants, able to build necessary parts of the system, for users, businesses or GTM ambassadors.
+
+#### c. Environmental experts
+
+The environmental experts should be independent from every team, and every company or private interests.
+Their responsibility is to assess, vote, and agree on:
+The list of resources that should be tracked.
+The reasonable sustainable usage of each resource.
+The current usage of each resource.
+
+#### d. Decentralized GTM ambassadors
+
+_This section is empty or not detailed enough_
+
+The Go To Market ambassadors 
+(to create) team organization + decentralization
+(to create) paragraph on possible GTM ways and timeline
+
+### 13. Go to market strategies: different deployment scenarios
+
+#### a. What is an MVP? 
+
+An MVP in our case would be a system that allows to give a precise measurement of one product of a store, taking into account 1 higher level in the supply chain, and give default HI measurements for all other products.
+
+The MVP can be deployed in 1 test store, partner of the program, with very highly engaged users.
+
+An MVP (V0) would allow the following parties to do the following things:
+
+INSERT TABLE!!!!!!!!!!!!!!!
+
+#### c. Scenario for a lean start: little or no investment available
+
+_This section is empty or not detailed enough_
+
+#### d. Scenario based on healthy funding from philanthropists being available 
+
+_This section is empty or not detailed enough_
+
+#### e. God-like: if we have global government-level access
+
+_This section is empty or not detailed enough_
+
+### 14. Go to market timeline (Where do we start first)
+
+INSERT TABLE!!!!!!!!!!!!!!!
+
+### 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved?
+
+_This section is empty or not detailed enough_
+
+### 16. Funding
+
+Would raising funds make sense and under which conditions should it be raised?
+
+_This section is empty or not detailed enough_
+
+### 17. Technological architecture, man-hours needed, investment needed
+
+_This section is empty or not detailed enough_
+
+### 18. Legal structures needed
+
+Probably a non profit established in a neutral country inspiring trust, such as Switzerland.
+
+_This section is empty or not detailed enough_
+
+### 19. Legal structures needed
+
+Appendix: Special cases and questions
+
+#### What happens if a consumer over-spends?
+
+At each purchase, the price of the good is debited from the credit of the buyer. If the buyer does not have enough balance, the purchase still happens, however its **balance goes negative**. At the end of the month, the balance is restored to the normal monthly credit. User can thus visualize their monthly performance and track their improvements, and their total debt, month by month, yearly, or lifetime for instance.
+
+#### Not perfectly fair calculation, works when taken globally. 
+
+It’s not a bug, it’s a feature. It allows for people who need more of a certain resource than another, to be allowed to consume more of this resource than if each human was strictly limited for each resource, as long as they keep spending less than their monthly allowance, mankind as a whole should use only the resources it can sustainably produce.
+
+Prices are set by product, not by product by user: If a user never consumes resource A, and suddenly buys a product that consumes some A, one could say that he should be allowed to "spend" the amount of A that he saved, for free. Yet this would require an extremely complicated dynamic price calculation that would make it hard for groups of people to compare what's best and target what to cut from their purchase and not. The system is not about being perfectly fair, the system is about helping masses consume better in average, so that the global impact goes down.
+
+#### How do we take supply chain waste into account?
+
+Waste is taken into account by the actual nature of the currency, and can be calculated with a standard double entry accounting. As this is a zero-sum game, the eco credits that the business receives must equal the eco credits the business pays to its suppliers when it buys from them.
+
+To see how much they are wasting, the customers need to be “paying the store” in eco credits. We see how much the store purchases for, and how much it gets from customers. The difference is what they waste.
+All this will result in a monsterous database that will need to be kept up to date by partners amid institutions everywhere it’s possible.
+
+#### How do we take recycling into account?
+
+What about if we take into account resources where humans consume less than the planet can sustainably produce?
+
+### 20. Contact
+
+*** Jean-Charles Gasche**
+*** charles@airportworker.com
