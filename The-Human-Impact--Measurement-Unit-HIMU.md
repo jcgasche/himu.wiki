@@ -279,7 +279,7 @@ The Manhattan distance between two vectors (or points) a and b is defined as ∑
 
 This is known as Manhattan distance because all paths from the bottom left to top right of this idealized city have the same distance:
 
-![Manhattan Distance](https://imagizer.imageshack.com/img923/4518/wlgTlp.png)
+![Manhattan Distance](https://imagizer.imageshack.com/img922/1852/wr6mH2.png)
 
 This is also known as the 𝐿1 norm because the 𝐿𝑝 norm is defined as:
 
