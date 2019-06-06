@@ -160,15 +160,13 @@ Let’s take the simple case where 100% of the supply chain of a product is comp
 
 The Kirchhoff law is used in electronics, and describes how the total electric current going towards a node must equal the total electric current leaving the node:
 
-INSERT IMAGE!!!!!!!!!!!!!!!!!!!!
-
-![Kirchhoff Law](https://drive.google.com/file/d/1WCZwOplxwdH_R4wScFmBBlEbBNzT2h6C/view?usp=sharing)
+![Kirchhoff Law](https://imagizer.imageshack.com/img922/3350/jeMwIH.png)
 
 In order for the impact measurement to be accurate, every business along the supply chain needs to follow Kirchhoff’s law: the total amount of environmental currency paid by its customers must equal the amount it’s paying to its suppliers. Or in other terms, the customers are paying for the real net environmental cost of every one of the sub-components used in the product they purchase. 
 
 The impact "credit" is thus passed all the way to the top of the supply chain with a perfect accuracy, as such:
 
-INSERT IMAGE!!!!!!!!!!!!!!!!!!!!
+![Supply Chain](https://imagizer.imageshack.com/img921/7230/ch9reK.png)
 
 This supposes to have a 100% compliant supply chain, which of course can’t be the case out of the box. These concerns and how to circumvent them are addressed later in the text.
 
@@ -281,11 +279,11 @@ The Manhattan distance between two vectors (or points) a and b is defined as ∑
 
 This is known as Manhattan distance because all paths from the bottom left to top right of this idealized city have the same distance:
 
-![Manhattan Distance](https://imageshack.com/i/pnwlgTlpp)
+![Manhattan Distance](https://imagizer.imageshack.com/img923/4518/wlgTlp.png)
 
 This is also known as the 𝐿1 norm because the 𝐿𝑝 norm is defined as:
 
-![L1 Norm](https://imageshack.com/i/plUbZKafp)
+![L1 Norm](https://imagizer.imageshack.com/img921/2812/UbZKaf.png)
 
 You can see how p=1 and x=a-b leads to the first formula.
 
