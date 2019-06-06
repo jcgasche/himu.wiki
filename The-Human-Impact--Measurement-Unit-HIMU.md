@@ -455,10 +455,10 @@ Stage | Actions
 **Pilot / Prototyping** | Realization of an MVP
 **Pilot / Prototyping** | Selection of a community of composed of both 1 store and its consumers, motivated to be test users
 **Pilot / Prototyping** | Extension of the test to several communities (store+consumer)
-**Expansion* | Finalization of a working system
-**Expansion* | Selection of a high potential expansion vertical
-**Expansion* | Opening of signups to the general public
-**Expansion* | Establishment of a structure for a network of ambassadors, with a 2-way communication channel, to create a permanent feedback loop
+**Expansion** | Finalization of a working system
+**Expansion** | Selection of a high potential expansion vertical
+**Expansion** | Opening of signups to the general public
+**Expansion** | Establishment of a structure for a network of ambassadors, with a 2-way communication channel, to create a permanent feedback loop
 
 ### 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved?
 
