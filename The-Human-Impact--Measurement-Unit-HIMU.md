@@ -78,7 +78,7 @@ This problem is contiguous with "green marketing", that often puts forward envir
 
 A first reason why it’s extremely hard for the global public to make efforts in favor of a reduction of human impact, is the lack of an efficient and ubiquitous measurement system for each person’s individual impact.
 
-####> "You can only improve what you measure" - How do you measure your daily environmental impact?
+#### > "You can only improve what you measure" - How do you measure your daily environmental impact?
 
 The transition that needs to take place in order to consume globally in a sustainable way will require a complete re-invention and re-construction of the industrial, agricultural, and logistic systems and processes in place. This can only be accomplished with a stronger than ever economy, which we can consider as representing the level of organization that a society achieves in supplying the goods and services demanded by the market (itself).
 
