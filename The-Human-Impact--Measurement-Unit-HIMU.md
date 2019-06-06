@@ -70,7 +70,7 @@ At the contrary, market dynamics seem to have consistently outpaced political dy
 
 Bottom-up actions, have proven to engage and complete transitions starting from the markets, till the political level. However in the human impact field, such actions have proven hard to establish on markets, for both technical reasons, financial reasons, and public acceptation reasons.
 
-Taking the example of organic production, which is supposed to be better for the environment than conventional production. [recall the facts with organic: what is the proportion of it in sales? What could be an objective? What is the price difference? What are the problems with getting more organic on the markets?] Transitioning to fully organic production is hard, technically, but even harder business wise. It requires large capital expenditures for farmers, while selling their entire production is hard: people don’t want to pay more for food that looks the same and that sometimes does not present the guarantee of a better quality. Because of market dynamics, people won’t pay a higher price for a product that does not present a guarantee for a greater quality, unless they can clearly visualize the difference it makes on the human impact.
+_Taking the example of organic production, which is supposed to be better for the environment than conventional production. [recall the facts with organic: what is the proportion of it in sales? What could be an objective? What is the price difference? What are the problems with getting more organic on the markets?] Transitioning to fully organic production is hard, technically, but even harder business wise. It requires large capital expenditures for farmers, while selling their entire production is hard: people don’t want to pay more for food that looks the same and that sometimes does not present the guarantee of a better quality. Because of market dynamics, people won’t pay a higher price for a product that does not present a guarantee for a greater quality, unless they can clearly visualize the difference it makes on the human impact._
 
 This problem is contiguous with "green marketing", that often puts forward environmental qualities of products without any real ground for it, and even less breakthrough changes, resulting in sticking a green label on an existing product to improve its sales. 
 
@@ -78,7 +78,7 @@ This problem is contiguous with "green marketing", that often puts forward envir
 
 A first reason why it’s extremely hard for the global public to make efforts in favor of a reduction of human impact, is the lack of an efficient and ubiquitous measurement system for each person’s individual impact.
 
-> "You can only improve what you measure" - How do you measure your daily environmental impact?
+####> "You can only improve what you measure" - How do you measure your daily environmental impact?
 
 The transition that needs to take place in order to consume globally in a sustainable way will require a complete re-invention and re-construction of the industrial, agricultural, and logistic systems and processes in place. This can only be accomplished with a stronger than ever economy, which we can consider as representing the level of organization that a society achieves in supplying the goods and services demanded by the market (itself).
 
