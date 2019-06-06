@@ -2,19 +2,18 @@
 ### White paper for an indicator measuring the environmental impact of every product and service to enable a market-driven action to protect the environment.
 
 
-**Alternative titles:**
-
-White paper for an environmental currency enabling a bottom-up action against climate change.
-
-White Paper for a currency used to trade each individual’s ecological impact
-
-White Paper for a global environmental currency to foster sustainable development through consumer consciousness.
-
-
-
 # Abstract
 
-(not-completed)
+Based on recent observations, the authors of this paper have found that:
+* Human activities are responsible for catastrophic damage to the planet
+* The impact of these activities are bound to be irreversible and immediate action to change the course of events is required.
+* Top level action, whether governmental or private, is currently not powerful enough and not fast enough to reach this objective.
+* Recent examples of disruptive technologies and business models have shown that market driven actions were both swift and hard to stop, while changing established industries.
+* The market, people, seem more and more concerned by environmental issues, and willing to act; yet every human in developed countries is widely overusing the earth's resources.
+* One of the primary reasons is that it is hard or impossible to measure the consequences of each of our actions on the planet.
+
+The individuals, but also businesses, thus need a unique indicator measuring the environmental impact of each of their actions, and products they purchase.
+This is the HIMU, the Human Impact Measurement Unit.
 
 
 # Table of Contents:
