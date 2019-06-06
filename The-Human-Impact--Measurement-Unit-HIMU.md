@@ -50,14 +50,14 @@ White Paper for a global environmental currency to foster sustainable developmen
 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved? ................................................................................................................................. 28
 16. Funding ..................................................................................................................................... 28
 17. Technological architecture, man-hours needed, investment needed ..................................... 28
-18. Legal structures needed	28
-19. Appendix: Special cases and questions	29
-* What happens if a consumer over-spends?	29
-* Not perfectly fair calculation, works when taken globally.	29
-* Can a business charge more to its customers than it paid for (accumulate savings)?	30
-* How do we take supply chain waste into account?	30
-* How do we take recycling into account?	30
-20. Contact	31
+18. Legal structures needed .......................................................................................................... 28
+19. Appendix: Special cases and questions ................................................................................... 29
+* What happens if a consumer over-spends? ............................................................................ 29
+* Not perfectly fair calculation, works when taken globally ......................................................... 29
+* Can a business charge more to its customers than it paid for (accumulate savings)? .......... 30
+* How do we take supply chain waste into account? ................................................................. 30
+* How do we take recycling into account? ................................................................................. 30
+20. Contact ........................................................................................................................................ 31
 
 
 ### 1. Problem
