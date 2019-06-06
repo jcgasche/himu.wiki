@@ -12,8 +12,30 @@ Based on recent observations, the authors of this paper have found that:
 * More and more people seem concerned by environmental issues, and willing to act and change their life to preserve the environment; yet every human in developed countries is widely overusing the earth's resources.
 * One of the primary reasons is that it is hard or impossible to measure the consequences of each of our actions on the planet.
 
-The individuals, but also businesses, thus need a unique indicator measuring the environmental impact of each of their actions, and products they purchase.
-This is the HIMU, the Human Impact Measurement Unit.
+Thus individuals, but also businesses, need a unique indicator measuring the environmental impact of each of their actions.
+This is the HIMU, the Human Impact Measurement Unit. Simply said, it puts an environmental price tag on every product that can be purchased on the market, showed along with the usual price tag.
+
+Example:
+> A cafe, sells two kinds of salads: 
+> a vegetables salad, for $15 
+> and a beef salad, also for $15.
+> 
+> Just based on this information, it is not immediately obvious to a consumer that a salad might cost more than another.
+> Of course, savvy people will know that an average beef salad has got a greater environmental impact than an average vegetable salad. 
+>
+> But how many environmental salads make an impact equivalent to one beef salad?
+> The HIMU is here to tell.
+> In this purely fictional case, the price of the salads could become:
+>
+> Vegetables salad: 5 + 10 HIMUs
+> Beef salad: 5 + 30 HIMUs
+>
+> Making it obvious that choosing the beef salad comes at a greater cost.
+
+
+The HIMU system also comprises an income concept: each human is born with a right to use a certain, and equal amount of the planet's resources, such that human activities are sustainable if every human on the planet was to use this amount. 
+This translates in a monthly credit of HIMUs, given every month to all users, that corresponds to their right to use the resources of the planet.
+Every time they consume something, the HIMU price gets subtracted from their account. If they spend more in a month than they receive, it shows them that they live in debt of the planet.
 
 
 # Table of Contents:
