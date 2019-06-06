@@ -20,20 +20,20 @@ White Paper for a global environmental currency to foster sustainable developmen
 2. Current limitations ...................................................................................................................... 5
 3. Concept ...................................................................................................................................... 8
 4. Why make it a currency, and not just an indicator? ................................................................... 9
-5. How is the environmental impact information passed along the entire supply chain? ............. 9.
+5. How is the environmental impact information passed along the entire supply chain? ............. 9
 
-* The Kirchhoff law .......................................................................................................................10
+* The Kirchhoff law ....................................................................................................................... 10
 
-6. What is the business incentive for them to participate? 11
-7. Concrete use-cases of a single, universal indicator 12
-8. How is the impact price of goods and services determined in theory (Section in pre-draft) 15
-* a. Definitions: 15
-* b. What is the Manhattan distance or Manhattan norm? 16
-9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information) 19
-10. In practice: system overview	21
-* a. How do end users (consumers) use the system?	21
-* b. How do stores and suppliers use the system?	21
-* c. How do we calculate and assess in practice?	22
+6. What is the business incentive for them to participate? ........................................................... 11
+7. Concrete use-cases of a single, universal indicator ..................................................................  12
+8. How is the impact price of goods and services determined in theory (Section in pre-draft) .. 15
+* a. Definitions: .............................................................................................................................. 15
+* b. What is the Manhattan distance or Manhattan norm? ........................................................... 16
+9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information) ............................................... 19
+10. In practice: system overview ....................................................................................................... 21
+* a. How do end users (consumers) use the system? ................................................................... 21
+* b. How do stores and suppliers use the system? ....................................................................... 21
+* c. How do we calculate and assess in practice? ......................................................................... 22
 11. Practical example (Exercise)	22
 12. Organization Structure	23
 * a. Strategy team	23
