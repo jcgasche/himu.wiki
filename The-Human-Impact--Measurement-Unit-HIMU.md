@@ -484,8 +484,7 @@ What about if we take into account resources where humans consume less than the 
 
 ### 20. Contact
 
-⋅⋅⋅Jean-Charles Gasche⋅⋅
-⋅⋅⋅charles@airportworker.com
+Jean-Charles Gasche
 
-⋅⋅⋅To have a line break without a paragraph, you will need to use two trailing spaces.⋅⋅
-⋅⋅⋅Note that this line is separate, but within the same paragraph.
+charles@airportworker.com
+
