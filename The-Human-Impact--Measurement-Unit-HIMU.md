@@ -445,7 +445,20 @@ _This section is empty or not detailed enough_
 
 ### 14. Go to market timeline (Where do we start first)
 
-INSERT TABLE!!!!!!!!!!!!!!!
+Stage | Actions
+--- | --- 
+**Definition** | Draft a white paper
+**Definition** | Get feedback from individuals with a potential to enter the team of contributors
+**Definition** | Get feedback from individuals/professionals playing a role in environment protection lobbies, NGOs, and political parties
+**Definition** | Get feedback from business owners with the potential to become early adopters
+**Pilot / Prototyping** | Mock ups and feedback gathering from potential early adopter consumers. Getting in touch with relevant consumer associations
+**Pilot / Prototyping** | Realization of an MVP
+**Pilot / Prototyping** | Selection of a community of composed of both 1 store and its consumers, motivated to be test users
+**Pilot / Prototyping** | Extension of the test to several communities (store+consumer)
+**Expansion* | Finalization of a working system
+**Expansion* | Selection of a high potential expansion vertical
+**Expansion* | Opening of signups to the general public
+**Expansion* | Establishment of a structure for a network of ambassadors, with a 2-way communication channel, to create a permanent feedback loop
 
 ### 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved?
 
