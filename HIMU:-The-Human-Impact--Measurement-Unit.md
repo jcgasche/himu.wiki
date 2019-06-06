@@ -5,11 +5,11 @@
 # Abstract
 
 Based on recent observations, the authors of this paper have found that:
-* Human activities are responsible for catastrophic damage to the planet
+* Human activities are responsible for catastrophic damage to the planet.
 * The impact of these activities are bound to be irreversible and immediate action to change the course of events is required.
 * Top level action, whether governmental or private, is currently not powerful enough and not fast enough to reach this objective.
-* Recent examples of disruptive technologies and business models have shown that market driven actions were both swift and hard to stop, while changing established industries.
-* The market, people, seem more and more concerned by environmental issues, and willing to act; yet every human in developed countries is widely overusing the earth's resources.
+* Recent examples of disruptive technologies and business models have shown that market driven actions were both swift and hard to stop, while changing established industries and policies.
+* More and more people seem concerned by environmental issues, and willing to act and change their life to preserve the environment; yet every human in developed countries is widely overusing the earth's resources.
 * One of the primary reasons is that it is hard or impossible to measure the consequences of each of our actions on the planet.
 
 The individuals, but also businesses, thus need a unique indicator measuring the environmental impact of each of their actions, and products they purchase.
