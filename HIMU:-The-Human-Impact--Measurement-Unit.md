@@ -1,5 +1,5 @@
 
-### White paper for a currency measuring the environmental impact of a product throughout its entire supply chain.
+### White paper for an indicator measuring the environmental impact of every product and service to enable a market-driven action to protect the environment.
 
 
 **Alternative titles:**
