@@ -183,53 +183,53 @@ That helps set target for early adopters in both end-users, and businesses. The 
 
 ## 7. Concrete use-cases of a single, universal indicator
 
-**Carbon tax**
+### Carbon tax
 
 The carbon tax is a direct impediment to the economy. It impacts the lower social classes more than higher ones (richer people can pay for these carbon taxes and pollute a lot more than poorer people.)
 An indicator provides a softer incentive, more accurate. 
 
-**Trash bag tax**
+### Trash bag tax
 
 In countries like Switzerland, all trash must be disposed in government issued trash bags, sold at a high price, to incentivize people to decrease the amount of waste they generate.
 This approach takes into account only the overall waste volume, but not the impact of each piece of waste, and does not take into account other aspects intervening in the production process.
 
-**Exported waste and pollution**
+### Exported waste and pollution
 
 Some countries like China are responsible for a lot of the pollution of the world, but this pollution is caused by the production of goods for other countries, of which the citizens are primarily responsible for. 
 Only a measurement/grading system taking into account the entire supply chain is able to give an accurate result. A currency goes through the entire supply chain, and accounts for improvements that suppliers would make in their processes without the need for supervision.
 
-**Organic production**
+### Organic production
 
 Agriculture that is supposed to be better for the environment (organic or not), is usually hard for farmers to transition to technically, and even harder business wise. Customers have a hard time paying more for a production that can seem equivalent to them. Labels are often not enough of a guarantee to them. A measuring unit allows the market to know exactly what it is paying for, and choose if it is worth it. 
 
-**Market competition on ecology**
+### Market competition on ecology
 
 2 products claiming to be environmentally friendly can have very different impacts. A single measurement unit helps the customer understand what is the best value for price, and force companies towards a greater efficiency.
 
-**Clarity on marketing**
+### Clarity on marketing
 
 Many products claim to be eco-friendly are only re-branded products with a small tweak, without any real disruption. A clear indicator allows to differentiate pure marketing from real impact. That includes soaps, cars, electric power, carbon-compensated goods, …
 
-**Taking into account recycling**
+### Taking into account recycling
 
 Indicators taking into account recycling in their calculation cannot guarantee that a product will be recycled, at the level of performance taken into account for the calculation.
 A company recycling products would put back on the market some products with a very low environmental impact, such that it could even make an eco-credit profit, and be able to compensate the people recycling their used goods with eco-credits. 
 
-**Incentivizing re-use**
+### Incentivizing re-use
 
 Currently many businesses are only interested in selling newly-produced items, as opposed to re-using and repairing, or re-conditioning old, or used items. The considerably lower HI associated with re-using can incentivize customers, and thus businesses. 
 
-**Applying well known financial rationality**
+### Applying well known financial rationality
 
 When choosing between different investment options, for instance when choosing the type of window, roof, or energy generation for a house, a single impact indicator allows to apply the same mathematics used in finance, to calculate ROIs on a longer term. For instance, it could help decide between a low-quality insulation with a low production impact cost, and a higher quality insulation that would have a greater production impact cost.
 
-**Helping engineers, architects, designers, to build products with a lower environmental impact**
+### Helping engineers, architects, designers, to build products with a lower environmental impact
 
-**Helping store owners to put together an assortment that’s better for the environment**
+### Helping store owners to put together an assortment that’s better for the environment
 
-**Helping customers optimize their choices in terms of consumption**
+### Helping customers optimize their choices in terms of consumption
 
-**Helping large organizations assess their impact, and efforts to reduce it**
+### Helping large organizations assess their impact, and efforts to reduce it
 
 ## 8. How is the impact price of goods and services determined in theory _(Section in pre-draft)_
 
