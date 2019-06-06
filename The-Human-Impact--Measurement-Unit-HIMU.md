@@ -321,8 +321,6 @@ _-> the business counts every purchase even from non-compliant customers, and ma
 _-> soft launch: before we have enough power to enforce counting waste, we only act as a measuring unit, an indicator, that assesses as precisely as possible the HI._
 _We rely on trust and regular controls. This is not worse than how organic is produced today. -> what are the controls for organic?_
 
-
-
 _Let’s take strawberries. When someone buys generic strawberries in France at the supermarket, the ecoprice is determined from a generic list._
 _If the producer has registered with us however, we will ask for his usage information of all sorts of items. Their ecological cost will be added. And the total cost will be divided by the total quantity (weight) of strawberries produced, to get an ecoprice per kilo._
 _The ecoprice of each of the subproducts used to make strawberries will either come from a generic list, or, if their producer is registered, from the actual calculation._
@@ -419,13 +417,11 @@ The MVP can be deployed in 1 test store, partner of the program, with very highl
 
 An MVP (V0) would allow the following parties to do the following things:
 
-INSERT TABLE!!!!!!!!!!!!!!!
-
 Version | Users / Consumers | Businesses
 --- | --- | ---
 **MVP** | Get an account with a fixed amount of credits each month | Calculate a rough HI cost for each one of their products 
 **MVP** | Register all their purchases, and get their consumption taken into account in their balance | Save the results and formula for each of their products in a profile | Save the results and formula for each of their products in a profile
-**MVP** | Get an estimate of the HI cost of each product, before purchasing them. | .
+**MVP** | Get an estimate of the HI cost of each product, before purchasing them. | 
 
 #### b. Subsequent versions 
 
