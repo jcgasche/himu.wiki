@@ -156,7 +156,7 @@ Consumers now pay an environmental price for goods and services. But how is this
 
 Let’s take the simple case where 100% of the supply chain of a product is compliant with our system. Then, the environmental impact is transmitted simply along the chain using principles analogous to Kirchhoff’s law.
 
-### The Kirchhoff law.
+### The Kirchhoff Law.
 
 The Kirchhoff law is used in electronics, and describes how the total electric current going towards a node must equal the total electric current leaving the node:
 
@@ -281,11 +281,11 @@ The Manhattan distance between two vectors (or points) a and b is defined as ∑
 
 This is known as Manhattan distance because all paths from the bottom left to top right of this idealized city have the same distance:
 
-![Manhattan Distance](https://en.wikipedia.org/wiki/Taxicab_geometry#/media/File:Manhattan_distance.svg)
+![Manhattan Distance](https://imageshack.com/i/pnwlgTlpp)
 
 This is also known as the 𝐿1 norm because the 𝐿𝑝 norm is defined as:
 
-image!!!!!!! 
+![L1 Norm](https://imageshack.com/i/plUbZKafp)
 
 You can see how p=1 and x=a-b leads to the first formula.
 
