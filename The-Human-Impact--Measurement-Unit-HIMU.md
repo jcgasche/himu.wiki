@@ -12,6 +12,11 @@ White Paper for a global environmental currency to foster sustainable developmen
 
 
 
+# Abstract
+
+(not-completed)
+
+
 # Table of Contents:
 
 
