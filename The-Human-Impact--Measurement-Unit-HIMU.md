@@ -20,50 +20,47 @@ White Paper for a global environmental currency to foster sustainable developmen
 ## Table of Contents:
 
 
-1. Problem .................................................................................................................................... 4
+1. Problem 
+2. Current limitations 
+3. Concept
+4. Why make it a currency, and not just an indicator?
+5. How is the environmental impact information passed along the entire supply chain?
 
-2. Current limitations .................................................................................................................... 5
+* The Kirchhoff law
 
-3. Concept .................................................................................................................................... 8
-4. Why make it a currency, and not just an indicator? ................................................................. 9
-5. How is the environmental impact information passed along the entire supply chain? ........... 9
-
-* The Kirchhoff law ..................................................................................................................... 10
-
-6. What is the business incentive for them to participate? ......................................................... 11
-7. Concrete use-cases of a single, universal indicator ................................................................  12
-8. How is the impact price of goods and services determined in theory .................................... 15
-* a. Definitions: ............................................................................................................................ 15
-* b. What is the Manhattan distance or Manhattan norm? ......................................................... 16
-9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information) ................................................................................................................................................... 19
-10. In practice: system overview .................................................................................................... 21
-* a. How do end users (consumers) use the system? ................................................................ 21
-* b. How do stores and suppliers use the system? ..................................................................... 21
-* c. How do we calculate and assess in practice? ...................................................................... 22
-11. Practical example (Exercise) .................................................................................................... 22
-12. Organization Structure ............................................................................................................. 23
-* a. Strategy team ....................................................................................................................... 23
-* b. Technical team ..................................................................................................................... 23
-* c. Environmental experts .......................................................................................................... 24
-* d. Decentralized GTM ambassadors ........................................................................................ 24
-13. Go to market strategies: different deployment scenarios ....................................................... 24
-* a. What is an MVP? ................................................................................................................... 24
-* b. Subsequent versions ............................................................................................................ 25
-* c. Scenario for a lean start: little or no investment available ................................................... 25
-* d. Scenario based on healthy funding from philanthropists being available ........................... 25
-* e. God-like: if we have global government-level access ......................................................... 25
-14. Go to market timeline (Where do we start first) ...................................................................... 27
-15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved? ................................................................................................................................. 28
-16. Funding ..................................................................................................................................... 28
-17. Technological architecture, man-hours needed, investment needed ..................................... 28
-18. Legal structures needed .......................................................................................................... 28
-19. Appendix: Special cases and questions .................................................................................. 29
-* What happens if a consumer over-spends? ............................................................................ 29
-* Not perfectly fair calculation, works when taken globally ....................................................... 29
-* Can a business charge more to its customers than it paid for (accumulate savings)? .......... 30
-* How do we take supply chain waste into account? ................................................................. 30
-* How do we take recycling into account? ................................................................................. 30
-20. Contact ...................................................................................................................................... 31
+6. What is the business incentive for them to participate?
+7. Concrete use-cases of a single, universal indicator. How is the impact price of goods and services determined in theory
+* a. Definitions
+* b. What is the Manhattan distance or Manhattan norm?
+9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information)
+10. In practice: system overview
+* a. How do end users (consumers) use the system?
+* b. How do stores and suppliers use the system? 
+* c. How do we calculate and assess in practice?
+11. Practical example (Exercise)
+12. Organization Structure
+* a. Strategy team
+* b. Technical team
+* c. Environmental experts
+* d. Decentralized GTM ambassadors
+13. Go to market strategies: different deployment scenarios
+* a. What is an MVP? 
+* b. Subsequent versions
+* c. Scenario for a lean start: little or no investment available
+* d. Scenario based on healthy funding from philanthropists being available
+* e. God-like: if we have global government-level access
+14. Go to market timeline (Where do we start first)
+15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved? 
+16. Funding
+17. Technological architecture, man-hours needed, investment needed
+18. Legal structures needed
+19. Appendix: Special cases and questions
+* What happens if a consumer over-spends?
+* Not perfectly fair calculation, works when taken globally 
+* Can a business charge more to its customers than it paid for (accumulate savings)? 
+* How do we take supply chain waste into account? 
+* How do we take recycling into account? 
+20. Contact
 
 
 ## 1. Problem
@@ -245,7 +242,7 @@ In order to come up with a single price tag for a good or service being sold, 2 
 
 Hence, in order for the final price to be easy to determine, it should be the sum of the prices of all its sub-components; and each individual resource’s usage impact should be summed in the total using a same unique unit.
 
-### a. Definitions:
+### a. Definitions
 
 To determine any price P for a product, composed of several sub-components, we introduce:
 **Number of dimensions N**: the number of different resources we take into account in the calculation of the price. Each price can be expressed as the (Manhattan) norm of a vector, of which each dimension represents the usage price of one resource.
