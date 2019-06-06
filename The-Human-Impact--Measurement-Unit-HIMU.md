@@ -425,8 +425,11 @@ Version | Users / Consumers | Businesses
 
 #### b. Subsequent versions 
 
-INSERT TABLE!!!!!!!!!!!!!!!
-
+Version | Users / Consumers | Businesses
+--- | --- | ---
+**V1** | Present basic analytics on their HI, and what areas consume the most, and can be minimized | Higher than retail level businesses can be included in the calculations to generate price estimates
+**V1** |  | Calculate an exact HI cost for each product, taking into account 1 level higher in the supply chain
+**V1** |  | 
 
 #### c. Scenario for a lean start: little or no investment available
 
