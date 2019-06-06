@@ -285,7 +285,7 @@ This is known as Manhattan distance because all paths from the bottom left to to
 
 This is also known as the 𝐿1 norm because the 𝐿𝑝 norm is defined as:
 
-image 
+image!!!!!!! 
 
 You can see how p=1 and x=a-b leads to the first formula.
 
