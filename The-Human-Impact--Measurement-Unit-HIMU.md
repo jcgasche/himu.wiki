@@ -285,3 +285,94 @@ _For each resource, each human receives (after factoring in weights Ca, Cb, and 
 _In this case, each human receives 300 credits. However, if only 100 units of each resource can be consumed reasonably for a sustainable world, nothing prevents a human from buying a good or service that would cost 150 credits, but for which all of the cost would be in 1 of the resources. Taken at scale, this behavior could mean that humans could overshoot the sustainable consumption limit of a resource without breaking the rules of the system, or at least without being conscious of this fact._
 
 _This problem can be easily circumvented on the average of a population, by adding and adapting the weights on the dimensions of each resource, based on the overconsumption of this resource. The weights (here Ca, Cb, and Cc) can be updated on a regular basis, to take into account for a sudden over-usage._
+
+### 9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information)
+
+_By default, the impact of a good or service is determined by making the worst case scenario assumptions at every step that can’t be measured: producers that do not want to be audited are not participating in the effort to reduce the human impact, and should be penalized, no matter the actual performance of their products._
+
+_This section is empty or not detailed enough_
+
+
+_Strawberries at the market. By default, the default price._
+_If the seller is part of the program, and the producer of strawberries:_
+_We factor in transportation, point to point, at a default cost. If they want to make a claim that they use a special transportation system that is more ecological, we assess the validity and then factor it in._
+_The producer: we get from him the quantities of each resource we track that he has used for the production of the strawberries. We track. And we adjust the price of his strawberries._
+
+
+_What is the data structure for this?_
+_A product is defined as a chain of transformations?_
+
+_Free market model: Each supplier can decide of how much they should charge for their strawberries, but if they do not get from their customers enough to pay for environmental effort they need, it ads up as debt, factored in the prices of everything they sell, proportionally, at the following month._
+
+_We just monitor the highest level we can in the supply chain, and let the credits flow to the bottom. This is until we can reach the top level: the root producers or extractors of all the resources we want to include in our HIMU._
+
+_For instance, a compliant ecological fertilizer supplier would charge HIMUs to all its farmer clients, that would then need to get them back from the participating stores, and then customers, allowing us to monitor only the highest level fertilizer supplier._
+
+_Higher levels suppliers certify that they charge the full HI price for everything they purchase to their compliant clients that buy from them._
+_Each compliant client certify that they log in the system every and all of the products they use for production of their goods._
+
+_The problem is that:_
+_farmers don’t buy from only one store, some might not be compliant._
+_farmers don’t sell to only one store, some might not be compliant._
+_stores do not sell only to system users._
+
+_for stores: how do we differentiate sales to non-user customers from waste, that should impact the business’ debt and following month’s prices?_
+_-> the business counts every purchase even from non-compliant customers, and matches each with a check in fiduciary currency. -> this is very cumbersome for the business._
+_-> soft launch: before we have enough power to enforce counting waste, we only act as a measuring unit, an indicator, that assesses as precisely as possible the HI._
+_We rely on trust and regular controls. This is not worse than how organic is produced today. -> what are the controls for organic?_
+
+
+
+_Let’s take strawberries. When someone buys generic strawberries in France at the supermarket, the ecoprice is determined from a generic list._
+_If the producer has registered with us however, we will ask for his usage information of all sorts of items. Their ecological cost will be added. And the total cost will be divided by the total quantity (weight) of strawberries produced, to get an ecoprice per kilo._
+_The ecoprice of each of the subproducts used to make strawberries will either come from a generic list, or, if their producer is registered, from the actual calculation._
+_The ecoprice of shipping the strawberries will be guesstimated depending on locations of POS and producer, with a worst case scenario. If there is a better way in place, it will have to be entered in the system._
+_The system needs to have a full representation of the supply chain of each kind of item sold in the world._
+_A product, combined with more products, gives a product. The sum of all products’ ecoprice gives the product s final ecoprice._
+_How does this work practically for the end consumer? App UI._
+_How do people buy something and quickly pay for it?_
+_How do partner stores give a good breakdown of the eco cost quickly?_
+_An option could be to have bar codes next to each item, that the consumer is scanning when he shops._
+_The partner shop would fill in online the info about this product._
+
+### 10. In practice: system overview 
+
+_This section is empty or not detailed enough_
+
+_do not add too many details as this will evolve with time and iterations_
+
+Diagram showing the different parties
+* block diagram
+
+#### a. How do end users (consumers) use the system?
+
+* paragraph on User experience and its requirements for adoption
+
+#### b. How do stores and suppliers use the system?
+
+In order for the business integration with the system to be seamless, we ideally need to integrate on top of the merchant’s own payment+stock keeping system.
+
+One option could be to provide, through the App, a service of the kind "Self scan your items", that would deliver a total amount to pay, and an amount paid in currency.
+
+What does our early business user infrastructure looks like? Do they just keep track of things on paper (in which case software is an easy addition), or do they have a complicated stack? (in which case a partnership with cashier providers might be necessary)
+
+How does a store get set up? Entering a list of product in our db: requires some work, that we should do manually ourselves in the beginning. 
+
+#### c. How do we calculate and assess in practice?
+
+* paragraph on Assessment of impact and price setting: ideas of models to follow 
+
+-> step 1: provide customers with a generic cost for what they buy.
+-> step 2: provide customers with an exact cost for each item. -> how do we start with just an item, and investigate all the way to the top of the supply chain for it? Can we have a self-running assessment process for a product?
+
+How do we transform each partnering business in an ambassador that will sign up its suppliers for the system?
+
+### 11. Practical example (Exercise)
+
+_Onboarding a food market. What are the steps? (to create) an example of how we would onboard and measure prices on a food market._
+
+### 12. Organization Structure
+
+There is a central system that is managed by a central tech team, and an impact assessment team that puts prices on things.
+What is decentralized is how other teams go on to onboard more businesses, and market the system to users, on different markets, and assess the real impact.
+
