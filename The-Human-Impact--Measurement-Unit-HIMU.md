@@ -423,9 +423,8 @@ INSERT TABLE!!!!!!!!!!!!!!!
 
 Version | Users / Consumers | Businesses
 --- | --- | ---
-**MVP** | Get an account with a fixed amount of credits each month
-**MVP** | Calculate a rough HI cost for each one of their products. 
- | Register all their purchases, and get their consumption taken into account in their balance | Save the results and formula for each of their products in a profile.
+**MVP** | Get an account with a fixed amount of credits each month | Calculate a rough HI cost for each one of their products 
+**MVP** | Register all their purchases, and get their consumption taken into account in their balance | Save the results and formula for each of their products in a profile | Save the results and formula for each of their products in a profile
 **MVP** | Get an estimate of the HI cost of each product, before purchasing them. | .
 
 #### b. Subsequent versions 
