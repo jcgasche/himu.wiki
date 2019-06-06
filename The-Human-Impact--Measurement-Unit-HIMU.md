@@ -48,8 +48,8 @@ White Paper for a global environmental currency to foster sustainable developmen
 * e. God-like: if we have global government-level access ......................................................... 25
 14. Go to market timeline (Where do we start first) ...................................................................... 27
 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved? ................................................................................................................................. 28
-16. Funding ...................................................................................................................................... 28
-17. Technological architecture, man-hours needed, investment needed ...................................... 28
+16. Funding ..................................................................................................................................... 28
+17. Technological architecture, man-hours needed, investment needed ..................................... 28
 18. Legal structures needed	28
 19. Appendix: Special cases and questions	29
 * What happens if a consumer over-spends?	29
