@@ -44,8 +44,8 @@ White Paper for a global environmental currency to foster sustainable developmen
 * a. What is an MVP? ................................................................................................................... 24
 * b. Subsequent versions ............................................................................................................ 25
 * c. Scenario for a lean start: little or no investment available ................................................... 25
-* d. Scenario based on healthy funding from philanthropists being available .......................... 25
-* e. God-like: if we have global government-level access ........................................................ 25
+* d. Scenario based on healthy funding from philanthropists being available ........................... 25
+* e. God-like: if we have global government-level access .......................................................... 25
 14. Go to market timeline (Where do we start first) ....................................................... 27
 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved?	28
 16. Funding	28
