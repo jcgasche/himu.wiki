@@ -16,9 +16,9 @@ Table of Contents:
 
 1. Problem..................... 4
 2. Current limitations......... 5
-3. Concept............................................................................ 8
+3. Concept ......................................................................................................................................8
 4. Why make it a currency, and not just an indicator? 9
-5. How is the environmental impact information passed along the entire supply chain?..........................................................................................................................................9
+5. How is the environmental impact information passed along the entire supply chain? ..........................................................................................................................................9
 * The Kirchhoff law 10
 6. What is the business incentive for them to participate? 11
 7. Concrete use-cases of a single, universal indicator 12
