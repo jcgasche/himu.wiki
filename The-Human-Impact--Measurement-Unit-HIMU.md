@@ -1,5 +1,5 @@
-### **The Human Impact Measurement Unit**
-### HIMU
+## **The Human Impact Measurement Unit**
+## HIMU
 
 White paper for a currency measuring the environmental impact of a product throughout its entire supply chain.
 
@@ -484,5 +484,6 @@ What about if we take into account resources where humans consume less than the 
 
 ### 20. Contact
 
-*** Jean-Charles Gasche**
-*** charles@airportworker.com
+Jean-Charles Gasche
+
+charles@airportworker.com
