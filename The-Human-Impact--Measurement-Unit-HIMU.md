@@ -151,6 +151,8 @@ The Kirchhoff law is used in electronics, and describes how the total electric c
 
 INSERT IMAGE!!!!!!!!!!!!!!!!!!!!
 
+![Kirchhoff Law](https://drive.google.com/drive/u/2/folders/1KZgqFeM8Px-IfCOTXdBxkufcMvUzBIOP)
+
 
 In order for the impact measurement to be accurate, every business along the supply chain needs to follow Kirchhoff’s law: the total amount of environmental currency paid by its customers must equal the amount it’s paying to its suppliers. Or in other terms, the customers are paying for the real net environmental cost of every one of the sub-components used in the product they purchase. 
 
