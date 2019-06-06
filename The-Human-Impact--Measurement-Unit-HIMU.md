@@ -152,6 +152,7 @@ The Kirchhoff law is used in electronics, and describes how the total electric c
 
 INSERT IMAGE!!!!!!!!!!!!!!!!!!!!
 
+
 In order for the impact measurement to be accurate, every business along the supply chain needs to follow Kirchhoff’s law: the total amount of environmental currency paid by its customers must equal the amount it’s paying to its suppliers. Or in other terms, the customers are paying for the real net environmental cost of every one of the sub-components used in the product they purchase. 
 
 The impact "credit" is thus passed all the way to the top of the supply chain with a perfect accuracy, as such:
@@ -225,7 +226,7 @@ When choosing between different investment options, for instance when choosing t
 
 **Helping large organizations assess their impact, and efforts to reduce it**
 
-### 8. How is the impact price of goods and services determined in theory (Section in pre-draft)
+### 8. How is the impact price of goods and services determined in theory _(Section in pre-draft)_
 
 In order to come up with a single price tag for a good or service being sold, 2 constraints need to be addressed: 
 
