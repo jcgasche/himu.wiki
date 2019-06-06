@@ -29,7 +29,7 @@ White Paper for a global environmental currency to foster sustainable developmen
 8. How is the impact price of goods and services determined in theory .................................... 15
 * a. Definitions: ............................................................................................................................ 15
 * b. What is the Manhattan distance or Manhattan norm? ......................................................... 16
-9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information) ............................................. 19
+9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information) .................................................................................................................................................... 19
 10. In practice: system overview ..................................................................................................... 21
 * a. How do end users (consumers) use the system? ................................................................. 21
 * b. How do stores and suppliers use the system? ..................................................................... 21
