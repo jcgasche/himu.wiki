@@ -67,11 +67,6 @@ Every time they consume something, the HIMU price gets subtracted from their acc
 17. Technological architecture, man-hours needed, investment needed
 18. Legal structures needed
 19. Appendix: Special cases and questions
-* What happens if a consumer over-spends?
-* Not perfectly fair calculation, works when taken globally 
-* Can a business charge more to its customers than it paid for (accumulate savings)? 
-* How do we take supply chain waste into account? 
-* How do we take recycling into account? 
 20. Contact
 
 
