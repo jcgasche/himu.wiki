@@ -51,15 +51,15 @@ Every time they consume something, the HIMU price gets subtracted from their acc
 7. Concrete use-cases of a single, universal indicator. How is the impact price of goods and services determined in theory
 9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information)
 10. In practice: system overview
-* a. How do end-users (consumers) use the system?
-* b. How do businesses use the system? 
-* c. How do we calculate and assess i> n practice?
+a. How do end-users (consumers) use the system?
+b. How do businesses use the system? 
+c. How do we calculate and assess i> n practice?
 11. Practical example
 12. Organization's structure:
-* a. Strategy team
-* b. Technical team
-* c. Environmental experts
-* d. Decentralized GTM ambassadors
+a. Strategy team
+b. Technical team
+c. Environmental experts
+d. Decentralized GTM ambassadors
 13. Go to market strategies: different deployment scenarios
 14. Go to market timeline (Where do we start first)
 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved? 
@@ -67,11 +67,6 @@ Every time they consume something, the HIMU price gets subtracted from their acc
 17. Technological architecture, man-hours needed, investment needed
 18. Legal structures needed
 19. Appendix: Special cases and questions
-* What happens if a consumer over-spends?
-* Not perfectly fair calculation, works when taken globally 
-* Can a business charge more to its customers than it paid for (accumulate savings)? 
-* How do we take supply chain waste into account? 
-* How do we take recycling into account? 
 20. Contact
 
 
