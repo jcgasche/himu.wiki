@@ -18,8 +18,8 @@ This is the HIMU, the Human Impact Measurement Unit. Simply said, it puts an env
 
 Example:
 > A cafe, sells two kinds of salads: 
-> a vegetables salad, for $15 
-> and a beef salad, also for $15.
+> * a vegetables salad, for $15
+> * a beef salad, also for $15.
 > 
 > Just based on this information, it is not immediately obvious to a consumer that a salad might cost more than another.
 > Of course, savvy people will know that an average beef salad has got a greater environmental impact than an average vegetable salad. 
@@ -28,8 +28,8 @@ Example:
 > The HIMU is here to tell.
 > In this purely fictional case, the price of the salads could become:
 >
-> Vegetables salad: 5 + 10 HIMUs
-> Beef salad: 5 + 30 HIMUs
+> * Vegetables salad: $15 + 10 HIMUs
+> * Beef salad: $15 + 30 HIMUs
 >
 > Making it obvious that choosing the beef salad comes at a greater cost.
 
