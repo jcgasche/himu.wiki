@@ -517,8 +517,8 @@ _This section is empty or not detailed enough_
 
 Stage | Actions
 --- | --- 
-Ongoing | **Definition** | Finish white paper
-Ongoing | **Definition** | Get feedback from individuals with a potential to enter the team of contributors
+**Definition** | Finish white paper
+**Definition** | Get feedback from individuals with a potential to enter the team of contributors
 **Definition** | Prepare pitch deck to get feedback & interest from consumers 
 **Definition** | Prepare pitch deck to get feedback from businesses
 **Definition** | Get feedback from consumers
