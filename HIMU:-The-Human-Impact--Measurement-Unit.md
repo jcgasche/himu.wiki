@@ -131,28 +131,53 @@ To which the following are added:
 
 # 3. Concept
 
-The concept is based on an adaptation and augmentation of calculations like the ones done by online evaluations from NGOs. These calculators extrapolate how many planet earth would be needed to sustainably provide resources if the entire population of the planet was to live like a person taking the online test.
+HIMU is based on an adaptation and augmentation of calculations like the ones done by online evaluations from NGOs. These calculators extrapolate how many planet earth would be needed to sustainably provide resources if the entire population of the planet was to live like a person taking the online test.
 
+HIMU is a universal indicator suitable for all goods and services, giving a measure of their human impact in a single unit. HIMU represents the environmental cost of each good and service, their environmental "price tag".
 
-_Creating a single, universal indicator for all goods and services, giving a measure of their human impact in a single unit._
+This notion of price tag is not only an image, but as some necessities explained further require, HIMU is in fact designed to be considered and used like a kind of currency, that is used not instead, but alongside every fiat currency.
 
-_This indicator represents the environmental cost of each good and service, and as such can be considered and used like a new kind of currency, that is used not instead, but alongside every country’s currency._
+(NB: The necessity of designing the indicator like a currency is derived from the need to assess the impact of a product throughout its entire supply chain. See section 4: "Why make it a currency, and not just an indicator?")
 
-_While the usual currencies measure the value of human effort put into providing a good or a service, this currency measures the consumption of the resources of the planet made by this good or service._
+While the usual currencies measure the value of human effort put into providing a good or a service, this currency measures the consumption of the resources of the planet made by this good or service.
 
-Every human gets its right to dispose of the resources of the planet by receiving a certain amount of this currency at the beginning of each month. At every purchase they make, 2 prices need to be paid: the usual one,  representing the "human production effort" value, and a second one, representing the environmental cost associated.
+We're considering further that every human has a right to dispose of an equal share of the resources of the planet, so that this consumption is sustainable. When creating an account on the online service of HIMU, every human receives a certain amount of HIMU credits at the beginning of each month corresponding to this sustainable consumption. 
 
-Here is how this impacts decisions on a daily basis. Let’s consider the case of a restaurant offering 2 salads: a beef and parmesan cheese salad, and a vegetable salad. Both of them are offered at the same price of $15. However, as one can presume, the environmental effort required by the beef salad would be much greater than the vegetables one, resulting in a price in the environmental currency being much greater for the former than the latter. Market forces being at play, consumers willing to participate would be inclined to make a choice in favor of the less impacting vegetable salad, without hurting the restaurant’s finances. This acts as an incentive for the restaurant to offer more low-impact dishes.
+At every purchase made, 2 prices need to be paid: the usual one in fiat currency, representing the "human production effort" value, and a second one, representing the environmental cost associated.
 
-In a free market, the most powerful force is the market itself. Making the change come from the market is like creating an unstoppable force.
+The HIMU price should be deducted from each user's balance using a Web interface or mobile App to access HIMU's service.
+
+Here is how this impacts decisions on a daily basis.
+
+Example:
+> Let’s consider the case of a cafe, selling two kinds of salads: 
+> * a vegetables salad, for $15
+> * a beef salad, also for $15.
+> 
+> Just based on this information, it is not immediately obvious to a consumer that a salad might cost more than another.
+> Of course, savvy people will know that an average beef salad has got a greater environmental impact than an average vegetable salad. 
+>
+> But how many environmental salads make an impact equivalent to one beef salad?
+> The HIMU is here to tell.
+> In this purely fictional case, the price of the salads could become:
+>
+> * Vegetables salad: $15 + 10 HIMUs
+> * Beef salad: $15 + 30 HIMUs
+>
+> Making it obvious that choosing the beef salad comes at a greater cost.
+>
+> Market forces being at play, consumers willing to participate would be inclined to make a choice in favor of the less impacting vegetable salad, without hurting the restaurant’s finances. 
+> This acts as an incentive for the restaurant to offer more low-impact dishes, and for the customer to modulate its consumption.
+
+In a free market, the most powerful force is the market itself. HIMU is designed to work along with this force, and not against it. 
 
 # 4. Why make it a currency, and not just an indicator?
 
-For the end-user, a simple indicator measuring the impact of salad A, V/S salad B is enough to help reduce their impact. However, being able to provide this perfectly accurate measurement of the environmental impact for each and every product of a business is possible only at the condition of a perfect awareness of the "impact contribution" of each sub-component of the final product, and of each step in the production of each sub-component. 
+For the end-user, a simple indicator measuring the impact of salad A, V/S salad B is enough to help reduce their impact. However, being able to provide this perfectly accurate measurement of the environmental impact for each and every product of a business is possible only at the condition of a having perfect awareness of the "impact contribution" of each sub-component of the final product, and of each step in the production of each sub-component. 
 
 This can be seen as considerably hard, unless taking into account that each increment of the impact of the end-product is caused by a step that translates into an economic operation, with necessarily a financial transaction attached to it. As such, it is possible by following the financial transactions all along the supply chain, to link the end-consumer of a salad to the suppliers of each individual raw ingredient. Hence, by also using a parallel currency, the same path can be followed all the way to the top of the supply chain to similarly measure with precision the human-impact cost of any good or service.
 
-_Using a currency is the only way to measure accurately at scale the environmental impact caused by every operation in the global supply chain._
+HIMU is designed to be able to start up by giving values based on a best guess estimate, but scale so as to progressively keep track of every step in a supply chain.
 
 # 5. How is the environmental impact information passed along the entire supply chain?
 
@@ -172,19 +197,32 @@ The impact "credit" is thus passed all the way to the top of the supply chain wi
 
 ![Supply Chain](https://imagizer.imageshack.com/img921/7230/ch9reK.png)
 
-This supposes to have a 100% compliant supply chain, which of course can’t be the case out of the box. These concerns and how to circumvent them are addressed later in the text.
+This supposes to have a 100% compliant supply chain, which of course can’t be the case out of the box. These concerns and how to circumvent them are addressed further in the text.
 
-Simply summed up, in this ideal scenario, the end-consumers pay for the impact cost of each and every good and service they consume, and so is true of every business until the top of the supply chain. In reality, there are far more end-consumers than businesses producing raw materials: by monitoring and auditing the production of just a few of all businesses, we’re able to track down the exact environmental impact of each good till the end-consumer.
+Simply summed up, in this "full adoption" scenario, the end-consumers pay HIMUs for the impact-cost of each and every product they consume to the business that they purchase from; So is true of every business to their suppliers until the top of the supply chain. 
 
-# 6. What is the business incentive for them to participate?
+This means that: 
+* By monitoring and auditing the production of only the top-level businesses, making sure they declare correct values of production, and 
+* By making sure each business has zero-ed out balance at the end of each month, 
+HIMU is able to track down the exact environmental impact of each product for the end-consumer.
 
-First, let’s acknowledge that the system can seem like an incredible burden to businesses, as they would have to give a level of transparency they would not normally be comfortable with, and have to implement a parallel accounting and billing system, including hardware, software, and personnel training constraints.
+In practice, there are far more end-consumers than businesses producing raw materials, making it easier and easier with adoption to perform controls.
 
-Some of this burden can be reduced by designing elegant solutions, but it’s reasonable to say that there will always remain an increment of burden for businesses to participate in this system.
+# 6. What is the business incentive for businesses to participate?
 
-Hence, the only way to make up for this burden, if it cannot disappear, is for the system to be designed in a way that will more than compensate it, and bring an advantage to the early adopters.
+First, let’s acknowledge that the system can seem like an incredible burden to businesses for them to participate.
+In particular, the main drawbacks are:
+* The need to give a level of transparency they would not normally be comfortable with
+* Having to implement parallel accounting and billing systems, including hardware, software, and personnel training constraints.
+* Having to calculate/estimate the impact of each of their products.
+* Not necessarily being satisfied with the HIMU-prices given to their own products.
+* Discouraging customers from purchasing by reminding them of the impact.
 
-For this, the greatest force is the great enthusiasm and motivation of some customers, in many parts of the world, to make changes in their life to minimize their impact.
+Some of this burden can be reduced by designing elegant technical solutions, but it’s reasonable to say that there will always remain some friction for businesses to participate in this system.
+
+The only way to make up for the remaining burden is for the system to be designed in a way that will more than compensate it, and bring an economical advantage to early adopters.
+
+For this, the greatest asset is the great enthusiasm and motivation of some customers, in many parts of the world, to make changes in their life to minimize their impact.
 These extremely engaged customers would form the core of early users needed, and voluntarily choose to spend more and more often at participating businesses than in other non-participating businesses.
 
 That helps set target for early adopters in both end-users, and businesses. The former need to be the most environmentally-engaged citizens, the latter could be any business that sell to these customers with a marketing centered around these problematics.
@@ -206,9 +244,17 @@ This approach takes into account only the overall waste volume, but not the impa
 Some countries like China are responsible for a lot of the pollution of the world, but this pollution is caused by the production of goods for other countries, of which the citizens are primarily responsible for. 
 Only a measurement/grading system taking into account the entire supply chain is able to give an accurate result. A currency goes through the entire supply chain, and accounts for improvements that suppliers would make in their processes without the need for supervision.
 
+### Waste reduction
+
+Produced but not used products are responsible for a great part of the human impact on the planet.
+Just for food, 150-200Kgs per person are lost each year in the supply chain, before it even arrives in consumers' plates. That is before an additional 50Kgs are lost every year from waste before cooking, or leftovers in the plates.
+![Food waste per capita](http://www.fao.org/fileadmin/user_upload/save-food/images/graphics/mb060e02.jpg)
+For consumers, wasted products means an over-consumption that is reflected in their monthly balance.
+For businesses, once HIMU functions as a currency, this means increased HIMU prices on all their products in order to Zero-out their balance, making them less attractive.
+
 ### Organic production
 
-Agriculture that is supposed to be better for the environment (organic or not), is usually hard for farmers to transition to technically, and even harder business wise. Customers have a hard time paying more for a production that can seem equivalent to them. Labels are often not enough of a guarantee to them. A measuring unit allows the market to know exactly what it is paying for, and choose if it is worth it. 
+Agriculture that is supposed to be better for the environment (organic or not), is usually hard for farmers to transition to organic technically, and even harder business wise. Farmers are still facing considerable pressure at the time of switching to organic. Customers have a hard time paying more for a production that can seem equivalent to them. Labels are often not enough of a guarantee to them. A measuring unit allows the market to know exactly what it is paying for, and choose if it is worth it. 
 
 ### Market competition on ecology
 
@@ -239,7 +285,7 @@ When choosing between different investment options, for instance when choosing t
 
 ### Helping large organizations assess their impact, and efforts to reduce it
 
-# 8. How is the impact price of goods and services determined in theory _(Section in pre-draft)_
+# 8. The theory behind HIMU's pricing. _(Section in pre-draft)_
 
 In order to come up with a single price tag for a good or service being sold, 2 constraints need to be addressed: 
 
@@ -262,19 +308,23 @@ Let **X**, the N-dimensional space for each resource x that we include in the me
 For simplicity, we assume that each sub-component i is directly produced from the resources in **X**, without using any other sub-component.
 
 Let **MS** in **X**, the vector of the maximum quantity that can be sustainably used each month of each resource.
+
 **MSx** = the maximum sustainable quantity of x that all humans can use sustainably each month. This value is set regularly by a panel of experts.
 
 Let **Qi**, the vector of all quantities of resources x from vector X being used for sub-component i.
-Then Qxi = the quantity of x used to produce product i.
+
+Then **Qxi** = the quantity of x used to produce product i.
 
 **Cx** = an adjustment constant, unique to each resource, used to make prices human readable and eventually add arbitrary weights on resources.
+
 **Pix = Qxi / MSx * Cx**
+
 **Pi** = manhattan_norm(**Pix**) 
 
 and:
-**P** = sum(**Pi**) over all sub-components used to produce the product
+**P** = ∑**Pi** over all sub-components used to produce the product
 
-Because it is more destabilizing for humans to deal with income variations than price variations, using Qix/MSx and Cx as factors (equivalent to the number of times the planet over-consumes this specific resource) helps introduce, enhance, or decrease price differences if some resources’ usage need to be urgently decreased, or fostered.
+Because it is more destabilizing for humans to deal with income variations than price variations, using **Qix/MSx** and **Cx** as factors (equivalent to the number of times the planet over-consumes this specific resource) helps introduce, enhance, or decrease price differences if some resources’ usage need to be urgently decreased, or fostered.
 For instance if a resource is used by the planet 2x more than sustainably reasonable, a 2x factor can applied on the prices of this resource to emphasize the harm.
 
 ### b. What is the Manhattan distance or Manhattan norm?
@@ -291,6 +341,7 @@ This is also known as the 𝐿1 norm because the 𝐿𝑝 norm is defined as:
 
 You can see how p=1 and x=a-b leads to the first formula.
 
+
 _With a Manhattan distance to keep track of the usage of resources, in theory, the following problem could happen:_
 
 _Let A,B and C, 3 resources that we are tracking the usage of._
@@ -299,11 +350,15 @@ _In this case, each human receives 300 credits. However, if only 100 units of ea
 
 _This problem can be easily circumvented on the average of a population, by adding and adapting the weights on the dimensions of each resource, based on the overconsumption of this resource. The weights (here Ca, Cb, and Cc) can be updated on a regular basis, to take into account for a sudden over-usage._
 
-# 9. How is the human impact of each node in the supply chain, and the final price determined in practice (Where do we get the information from, and how to make up for missing information)
+# 9. HIMU's pricing in practice
+
+
+### _This section is empty or not detailed enough_
+
+
+`Where do we get the information from, and how to make up for missing information`. The goal of this section is to explain how a price is calculated at a startup level, with a concrete example. It could contain the exhaustive list of resources we are tracking the usage of.
 
 _By default, the impact of a good or service is determined by making the worst case scenario assumptions at every step that can’t be measured: producers that do not want to be audited are not participating in the effort to reduce the human impact, and should be penalized, no matter the actual performance of their products._
-
-_This section is empty or not detailed enough_
 
 
 _Strawberries at the market. By default, the default price._
@@ -348,7 +403,9 @@ _The partner shop would fill in online the info about this product._
 
 # 10. In practice: system overview 
 
-_This section is empty or not detailed enough_
+
+### _This section is empty or not detailed enough_
+
 
 _do not add too many details as this will evolve with time and iterations_
 
@@ -456,18 +513,22 @@ _This section is empty or not detailed enough_
 
 _This section is empty or not detailed enough_
 
-# 14. Go to market timeline (Where do we start first)
+# 14. Go to market, timeline, TODO list 
 
 Stage | Actions
 --- | --- 
-**Definition** | Draft a white paper
-**Definition** | Get feedback from individuals with a potential to enter the team of contributors
-**Definition** | Get feedback from individuals/professionals playing a role in environment protection lobbies, NGOs, and political parties
-**Definition** | Get feedback from business owners with the potential to become early adopters
-**Pilot / Prototyping** | Mock ups and feedback gathering from potential early adopter consumers. Getting in touch with relevant consumer associations
-**Pilot / Prototyping** | Realization of an MVP
-**Pilot / Prototyping** | Selection of a community of composed of both 1 store and its consumers, motivated to be test users
-**Pilot / Prototyping** | Extension of the test to several communities (store+consumer)
+Ongoing | **Definition** | Finish white paper
+Ongoing | **Definition** | Get feedback from individuals with a potential to enter the team of contributors
+**Definition** | Prepare pitch deck to get feedback & interest from consumers 
+**Definition** | Prepare pitch deck to get feedback from businesses
+**Definition** | Get feedback from consumers
+**Definition** | Get feedback from businesses
+**Prototyping** | Re-definition of the MVP requirements
+**NGO Validation** | Prepare pitch deck to get feedback from env. defense NGO individuals + define impact calculation rules
+**NGO Validation** | Get feedback from individuals/professionals playing a role in environment protection lobbies, NGOs, and political parties + define impact calculation
+** Prototyping** | Realization of the MVP
+**Pilot** | Selection of a community of composed of both 1 store and its consumers, motivated to be test users
+**Pilot** | Extension of the test to several communities (store+consumer)
 **Expansion** | Finalization of a working system
 **Expansion** | Selection of a high potential expansion vertical
 **Expansion** | Opening of signups to the general public
@@ -475,27 +536,25 @@ Stage | Actions
 
 # 15. Long term vision: what does the initiative and the world look like if the best case scenario is achieved?
 
-_This section is empty or not detailed enough_
+###_This section is empty or not detailed enough_
 
 # 16. Funding
 
 Would raising funds make sense and under which conditions should it be raised?
 
-_This section is empty or not detailed enough_
+###_This section is empty or not detailed enough_
 
 # 17. Technological architecture, man-hours needed, investment needed
 
-_This section is empty or not detailed enough_
+###_This section is empty or not detailed enough_
 
 # 18. Legal structures needed
 
 Probably a non profit established in a neutral country inspiring trust, such as Switzerland.
 
-_This section is empty or not detailed enough_
+###_This section is empty or not detailed enough_
 
-# 19. Legal structures needed
-
-Appendix: Special cases and questions
+# 19. Appendix: Special cases and questions
 
 ### What happens if a consumer over-spends?
 
@@ -521,5 +580,4 @@ What about if we take into account resources where humans consume less than the 
 # 20. Contact
 
 Jean-Charles Gasche
-
 charles@airportworker.com
